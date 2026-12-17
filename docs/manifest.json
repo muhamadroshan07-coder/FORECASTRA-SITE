@@ -1,0 +1,18 @@
+{
+  "name": "FORECASTRA Environmental Intelligence",
+  "short_name": "FORECASTRA",
+  "description": "Environmental intelligence and opt-in hazard notifications by Quantum Minds.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071321",
+  "theme_color": "#071321",
+  "icons": [
+    {
+      "src": "./icon.svg?v=20261217-full-globe-icon-v4",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
